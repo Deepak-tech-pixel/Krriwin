@@ -222,6 +222,8 @@ img { display: block; max-width: 100%; }
 .gallery-grid-page figure { margin: 0; background: #fff; }
 .gallery-grid-page img { height: 300px; }
 .gallery-grid-page figcaption { padding: 15px 18px; color: var(--navy); font-weight: 800; }
+.gallery-grid-page figcaption strong { display: block; font: 800 16px "Montserrat", sans-serif; }
+.gallery-grid-page figcaption p { margin: 8px 0 0; color: var(--muted); font-size: 13px; font-weight: 500; line-height: 1.6; }
 .stationery-gallery-grid { grid-template-columns: repeat(2, 1fr); }
 
 .industry-grid, .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
